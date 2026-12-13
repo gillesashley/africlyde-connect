@@ -99,6 +99,15 @@ export function Footer() {
               </span>
             </li>
             <li className="flex gap-3">
+              <Phone className="mt-0.5 size-4 shrink-0 text-accent" />
+              <span>
+                <a href="tel:+447990453547" className="hover:text-accent">
+                  07990 453547
+                </a>
+                <span className="text-xs text-navy-foreground/50"> (UK)</span>
+              </span>
+            </li>
+            <li className="flex gap-3">
               <Mail className="mt-0.5 size-4 shrink-0 text-accent" />
               <a href="mailto:info@africlyde.co.uk" className="hover:text-accent">
                 info@africlyde.co.uk
@@ -141,9 +150,19 @@ export function Footer() {
 
       <div className="border-t border-white/10 bg-white/3">
         <div className="container-page flex flex-col items-center justify-between gap-3 py-8 text-center sm:flex-row sm:text-left">
-          <p className="text-2xl font-extrabold tracking-tight text-navy-foreground sm:text-3xl">
-            LET'S TALK LOGISTICS
-          </p>
+          <div>
+            <p className="text-2xl font-extrabold tracking-tight text-navy-foreground sm:text-3xl">
+              LET'S TALK LOGISTICS
+            </p>
+            <a
+              href="tel:+447990453547"
+              className="mt-2 inline-flex items-center gap-2 text-sm font-semibold text-navy-foreground/85 hover:text-accent"
+            >
+              <Phone className="size-4 text-accent" />
+              07990 453547
+              <span className="text-xs font-normal text-navy-foreground/50">(UK)</span>
+            </a>
+          </div>
           <Link
             to="/quote"
             className="inline-flex items-center gap-1.5 text-sm font-semibold text-accent transition-colors hover:text-navy-foreground"

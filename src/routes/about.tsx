@@ -1,5 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { ArrowRight, CheckCircle2 } from "lucide-react";
+import { ArrowRight, CheckCircle2, Phone } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { CtaBanner, PageHero, SectionHeading } from "@/components/site/Blocks";
 import { Reveal } from "@/components/site/Reveal";
@@ -53,11 +53,21 @@ function About() {
         title="Built in Africa, engineered for global trade."
         body="AfClyde Logistics and Trading moves freight for mining houses, manufacturers, health ministries and retailers who cannot afford guesswork. We own the assets, hold the licences and publish the performance."
       >
-        <Button asChild variant="accent" size="xl">
-          <Link to="/contact">
-            Talk to our team <ArrowRight className="size-4" />
-          </Link>
-        </Button>
+        <div className="flex flex-wrap items-center gap-4">
+          <Button asChild variant="accent" size="xl">
+            <Link to="/contact">
+              Talk to our team <ArrowRight className="size-4" />
+            </Link>
+          </Button>
+          <a
+            href="tel:+447990453547"
+            className="inline-flex items-center gap-2 text-sm font-semibold text-navy-foreground hover:text-accent"
+          >
+            <Phone className="size-4 text-accent" />
+            07990 453547
+            <span className="text-xs font-normal text-navy-foreground/60">(UK)</span>
+          </a>
+        </div>
       </PageHero>
 
       <section className="section-y">
